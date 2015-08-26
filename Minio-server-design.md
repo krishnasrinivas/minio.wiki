@@ -7,4 +7,4 @@ admin.json - webui administration config ex. password for webui login
 
 buckets.json - list of buckets
 
-<bucketname> directory will have all the partial files. Each partial file contains sorted list of objects for that partial. Each object will contain info related to that object ex. object name, location of the object parts (8+8=16)
+``<bucketname>`` directory will have all the partial files. Each partial file contains sorted list of objects for that partial. Each object will contain info related to that object ex. object name, location of the object parts (8+8=16)
