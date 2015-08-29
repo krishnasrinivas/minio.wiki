@@ -8,13 +8,13 @@
     "onebuck": {
       "version": "1.0.0",
       "name": "onebuck",
-      "acl": "private",
+      "acl": "public-read",
       "created": "2015-08-26T22:56:42.919116796Z",
     },
     "threebuck": {
       "version": "1.0.0",
       "name": "threebuck",
-      "acl": "private",
+      "acl": "public-read-write",
       "created": "2015-08-26T22:56:51.339967396Z",
     },
     "twobuck": {
