@@ -7,4 +7,5 @@ List of json files
 
 [buckets.json](buckets.json) - list of buckets
 
-``<bucketname>`` directory will have all the partial files. Each partial file contains sorted list of objects for that partial. Each listing will contain info related to that object ex. object name, location of the object parts (8+8=16)
+``minio`` is a special bucket which will contain all the minio related files that need to be backed by donut. (above mentioned files)
+
