@@ -1,3 +1,4 @@
+```
 quorum_majority_write() returns true if 11 disks are up (among 16)
 quorum_majority_read() returns true if there are 6 parts (among 16) available of the highest version
 
@@ -12,3 +13,4 @@ In XL, during READ/STAT:
 2) if the object is at .temp/bucket/object and we have quorum_majority_read() return the read data
 3) else if the object is at bucket/object and we have quorum_majority_read() return the read data
 
+```
